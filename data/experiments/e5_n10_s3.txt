@@ -1,0 +1,12 @@
+# E5 змішані, n=10, load=0.9, seed=3
+# pid arrival burst priority [io_at io_duration]
+1 0 3 1
+2 25 36 6
+3 28 52 0
+4 39 5 6
+5 42 47 6
+6 58 4 3
+7 70 3 4
+8 78 3 0
+9 82 2 3
+10 118 3 7

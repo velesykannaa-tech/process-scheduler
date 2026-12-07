@@ -1,0 +1,6 @@
+# Приклад з конспекту (docs/01_teoriya.md, розділ 6)
+# pid arrival burst priority [io_at io_duration]
+1 0 5 2
+2 1 3 1
+3 2 8 4
+4 3 2 3

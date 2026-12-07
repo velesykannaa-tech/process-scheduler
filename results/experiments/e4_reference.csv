@@ -1,0 +1,3 @@
+algorithm,avg_waiting,avg_turnaround,avg_response,cpu_utilization,throughput,context_switches,switch_time,total_time
+FCFS,72.2997,83.5927,72.2997,82.5683,0.0737,99.0000,0.0000,1369.5667
+SRTF,17.0940,28.3870,14.1273,82.5683,0.0737,145.5333,0.0000,1369.5667

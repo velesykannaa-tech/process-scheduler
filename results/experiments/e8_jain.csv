@@ -1,0 +1,6 @@
+algorithm,jain_index
+FCFS,0.3139
+RR(q=2),0.9115
+Priority-P,0.3139
+MLFQ(3),0.3389
+CFS,1.0000
